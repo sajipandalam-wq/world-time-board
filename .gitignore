@@ -1,0 +1,4 @@
+android/key/
+android/build/
+*.jks
+*.idsig

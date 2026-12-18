@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The picture of the skies, and over it each word. The app sets where a word stands by its padding. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layoutDirection="ltr">
+    <ImageView
+        android:id="@+id/art"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY" />
+    <TextView
+        android:id="@+id/name0"
+        style="@style/Word.Bold" />
+    <TextView
+        android:id="@+id/weather0"
+        style="@style/Word" />
+    <TextClock
+        android:id="@+id/time0"
+        style="@style/Word.Bold" />
+    <TextClock
+        android:id="@+id/date0"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/sun0"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/name1"
+        style="@style/Word.Bold" />
+    <TextView
+        android:id="@+id/weather1"
+        style="@style/Word" />
+    <TextClock
+        android:id="@+id/time1"
+        style="@style/Word.Bold" />
+    <TextClock
+        android:id="@+id/date1"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/sun1"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/name2"
+        style="@style/Word.Bold" />
+    <TextView
+        android:id="@+id/weather2"
+        style="@style/Word" />
+    <TextClock
+        android:id="@+id/time2"
+        style="@style/Word.Bold" />
+    <TextClock
+        android:id="@+id/date2"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/sun2"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/name3"
+        style="@style/Word.Bold" />
+    <TextView
+        android:id="@+id/weather3"
+        style="@style/Word" />
+    <TextClock
+        android:id="@+id/time3"
+        style="@style/Word.Bold" />
+    <TextClock
+        android:id="@+id/date3"
+        style="@style/Word" />
+    <TextView
+        android:id="@+id/sun3"
+        style="@style/Word" />
+</FrameLayout>

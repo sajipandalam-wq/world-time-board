@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">World Time Board</string>
+    <string name="small">World Time · Small</string>
+    <string name="medium">World Time · Medium</string>
+    <string name="large">World Time · Large</string>
+</resources>
