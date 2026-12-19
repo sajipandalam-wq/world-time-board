@@ -1,5 +1,7 @@
 # World Time Board
 
+[![Build](https://github.com/sajipandalam-wq/world-time-board/actions/workflows/build.yml/badge.svg)](https://github.com/sajipandalam-wq/world-time-board/actions/workflows/build.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Release](https://img.shields.io/github/v/release/sajipandalam-wq/world-time-board)](https://github.com/sajipandalam-wq/world-time-board/releases/latest)
+
 ### By SS Creative Studio · AI • Art • Anointing
 
 A world clock for your Home Screen. It shows **Dubai, Kochi and New York**, each with its landmark, by day or by night, its flag, a live yellow clock, the weather, and sunrise and sunset.
@@ -16,7 +18,7 @@ A world clock for your Home Screen. It shows **Dubai, Kochi and New York**, each
 
 ## 📱 Android: the app
 
-**Download:** [WorldTimeBoard-1.4.1.apk](download/WorldTimeBoard-1.4.1.apk) (Android 8 or later)
+**Download:** the latest APK from [Releases](https://github.com/sajipandalam-wq/world-time-board/releases/latest), or [WorldTimeBoard-1.4.1.apk](download/WorldTimeBoard-1.4.1.apk) (Android 8 or later)
 
 1. Open the file on your phone and allow your browser or Files app to install it.
 2. Android may warn that it doesn't know the app. That's because it isn't from a store.
@@ -51,6 +53,16 @@ On iPhone the clocks show seconds, for example 2:52:10 PM. That's the only way a
 ![Medium widget design](images/mockup-medium.png)
 
 The landmark pictures were made with AI (GPT Image through Higgsfield).
+
+---
+
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). Changes are listed in [CHANGELOG.md](CHANGELOG.md).
+
+## License
+
+The code and pictures are under the [MIT License](LICENSE).
 
 ---
 
